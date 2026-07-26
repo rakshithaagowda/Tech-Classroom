@@ -1,62 +1,66 @@
-**🎓 Tech Classroom**
+# 🎓 Tech Classroom
 
-A modern web-based learning platform that enables students to learn technical subjects, practice quizzes, manage classroom activities, and improve productivity through an interactive digital learning environment.
+> A modern web-based learning platform that enables students to learn technical subjects, practice level-based quizzes, manage classroom activities, and improve productivity through an interactive digital learning environment.
 
-**📌 Overview**
+---
 
-Tech Classroom is a full-stack web application designed to simulate a digital classroom experience. It provides students with an organized platform to access study resources, attempt level-based quizzes, manage daily tasks, and monitor their learning progress.
+## 📌 Overview
 
-The project focuses on improving student engagement through interactive learning tools while demonstrating full-stack development using Flask and SQLite.
+**Tech Classroom** is a full-stack web application built to simulate a digital classroom experience. It provides students with an organized platform to access learning resources, attempt technical quizzes, manage daily tasks, and monitor their academic progress.
 
-**✨ Key Features**
+The project demonstrates full-stack web development using **Flask**, **SQLite**, **HTML**, **CSS**, and **JavaScript**, with a focus on creating an engaging and user-friendly learning environment.
 
-**🏫 Classroom Management**
+---
 
-Interactive classroom interface
-Subject-wise organization
-Easy navigation between learning modules
+## ✨ Features
 
-**🧠 Level-Based Quiz System**
+### 🏫 Classroom Management
+- Interactive classroom interface
+- Subject-wise organization
+- Easy navigation between learning modules
 
-Multiple technical subjects
-Progressive difficulty levels
-Instant score calculation
-Performance feedback after each quiz
+### 🧠 Level-Based Quiz System
+- Multiple technical subjects
+- Progressive difficulty levels
+- Instant score calculation
+- Performance feedback after each quiz
 
-**📊 Student Dashboard**
+### 📊 Student Dashboard
+- Track learning progress
+- View quiz performance
+- Quick access to classroom modules
 
-View learning progress
-Track quiz performance
-Quick access to classroom modules
+### 📚 Resource Library
+- Subject-wise study materials
+- Organized learning resources
+- Easy access to reference materials
 
-**📚 Resource Library**
+### 🤖 Chatbot Support
+- Rule-based chatbot for quiz assistance
+- Student guidance during learning
+- Interactive support interface
 
-Subject-wise study materials
-Organized learning resources
-Easy access to reference content
+### ✅ Productivity Tools
+- Personal To-Do List
+- Task management
+- Daily learning planner
 
-**🤖 Chatbot Support**
+---
 
-Basic quiz assistance
-Student guidance during learning
-Interactive support interface
+## 🛠️ Tech Stack
 
-**✅ Productivity Tools**
+| Category | Technologies |
+|----------|--------------|
+| **Backend** | Python, Flask |
+| **Frontend** | HTML5, CSS3, JavaScript |
+| **Database** | SQLite |
+| **Version Control** | Git, GitHub |
 
-Personal To-Do List
-Task management
-Daily learning planner
+---
 
-**🛠️ Tech Stack**
+## 📂 Project Structure
 
-Category	Technologies
-Backend	Python, Flask
-Frontend	HTML5, CSS3, JavaScript
-Database	SQLite
-Version Control	Git & GitHub
-
-**📂 Project Structure**
-
+```text
 TECH_CLASSROOM/
 │
 ├── backend/
@@ -78,31 +82,63 @@ TECH_CLASSROOM/
 │   └── resources/
 │
 └── README.md
+```
 
-**🚀 Getting Started**
+---
 
-1️⃣ Clone the Repository
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/rakshithaagowda/TECH-CLASSROOM.git
-2️⃣ Navigate to Backend
+```
+
+### 2. Navigate to the Backend Folder
+
+```bash
 cd TECH_CLASSROOM/backend
-3️⃣ Create Virtual Environment
+```
+
+### 3. Create a Virtual Environment
+
+```bash
 python -m venv venv
-4️⃣ Activate Virtual Environment
-Windows:
+```
+
+### 4. Activate the Virtual Environment
+
+**Windows**
+
+```bash
 venv\Scripts\activate
-macOS/Linux:
+```
+
+**macOS/Linux**
+
+```bash
 source venv/bin/activate
-5️⃣ Install Dependencies
+```
+
+### 5. Install Dependencies
+
+```bash
 pip install -r requirements.txt
-6️⃣ Run the Flask Server
+```
+
+### 6. Run the Flask Server
+
+```bash
 python app.py
-7️⃣ Launch the Frontend
+```
 
-Open
+### 7. Launch the Frontend
 
+Open the following file in your browser or using **VS Code Live Server**:
+
+```text
 frontend/index.html
-
-using your browser or VS Code Live Server.
+```
 
 ---
 ## 📸 Application Screenshots 
@@ -139,37 +175,61 @@ using your browser or VS Code Live Server.
 <img src="https://github.com/user-attachments/assets/cc38f5f2-e8aa-45e2-aa40-f54551b791f1" />
 
 ---
-**🎯 Future Enhancements:**
 
-🔐 Secure user authentication
-🤖 AI-powered chatbot using LLM APIs
-📈 Leaderboard and achievements
-☁️ Cloud deployment (Render / Vercel / AWS)
-📱 Responsive mobile interface
-📊 Advanced analytics dashboard
-🏅 Quiz badges and reward system
-🌙 Dark mode support
-💡 Learning Outcomes
+## 🎯 Future Enhancements
 
-**This project demonstrates practical experience in:**
+- 🔐 Secure user authentication
+- 🤖 AI-powered chatbot using LLM APIs
+- 🏆 Leaderboard and achievements
+- ☁️ Cloud deployment (Render / AWS / Vercel)
+- 📱 Fully responsive mobile interface
+- 📊 Advanced analytics dashboard
+- 🏅 Quiz badges and reward system
+- 🌙 Dark mode support
 
-Full Stack Web Development
-Flask Backend Development
-RESTful Routing
-SQLite Database Integration
-JavaScript DOM Manipulation
-Responsive Web Design
-Project Architecture
-Git & GitHub Workflow
+---
 
-**👩‍💻 Author**
+## 💡 Learning Outcomes
+
+This project demonstrates practical experience in:
+
+- Full-Stack Web Development
+- Flask Backend Development
+- RESTful Routing
+- SQLite Database Integration
+- JavaScript DOM Manipulation
+- Responsive Web Design
+- Project Architecture
+- Git & GitHub Version Control
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+If you'd like to improve the project:
+
+1. Fork the repository
+2. Create a new branch
+3. Commit your changes
+4. Push the branch
+5. Open a Pull Request
+
+---
+
+## 👩‍💻 Author
 
 **Rakshitha R S**
 
-**GitHub: https://github.com/rakshithaagowda**
+- GitHub: https://github.com/rakshithaagowda
 
-**⭐ Support**
+---
 
-If you found this project useful, consider giving it a ⭐ on GitHub.
+## ⭐ Show Your Support
 
-It helps others discover the project and motivates future improvements.
+If you found this project helpful, please consider giving it a **⭐ Star** on GitHub.
+
+Your support helps the project reach more developers and motivates future improvements.
+
+---
